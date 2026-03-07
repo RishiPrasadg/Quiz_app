@@ -15,7 +15,7 @@ function App() {
     <div className="app-container">
       {!start ? (
         <div className="card">
-          <h1 className="title">MCQ Quiz App</h1>
+          <h1 className="title">Multiple choice Questions Quiz App</h1>
 
           <label className="label">Select number of questions (1–10):</label>
           <input
